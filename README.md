@@ -36,7 +36,7 @@ R50 定位图采用 R3 实钻板框与安装孔作为机械基准。四根 DMX �
 
 | 硬件 | 型号与用途 | 原始资料 |
 | --- | --- | --- |
-| 运算主板 | 实机刷机档案采用 E11-45U 型号。两份系列文档的封面型号为 E-45U。 | [主板规格书（3 页）](./docs/motherboard/E-45U-specification.pdf) · [主板说明书（35 页）](./docs/motherboard/E-45U-manual.pdf) |
+| 运算主板 | 实机刷机档案采用铭微科技 E11-45U 型号。两份系列文档的封面型号为 E-45U。 | [主板规格书（3 页）](./docs/motherboard/E-45U-specification.pdf) · [主板说明书（35 页）](./docs/motherboard/E-45U-manual.pdf) |
 | 五寸液晶屏 | KYX-050-A，800 × 480，24 位并行 RGB。液晶有效区 108 × 64.8 mm。 | [屏幕规格书](./docs/display/KYX-050-A-specification.pdf) |
 | 屏幕转接板 | RT-01，LVDS 输入，40 针 RGB 接口输出。 | [转接板规格书与接口定义](./docs/display/RT-01-LVDS-to-RGB40-specification.pdf) |
 
