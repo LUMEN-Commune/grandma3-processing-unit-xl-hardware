@@ -6,6 +6,10 @@
 
 [整套资料下载（ZIP）](https://github.com/LUMEN-Commune/grandma3-processing-unit-xl-hardware/archive/refs/heads/main.zip) · [文件校验清单](./SHA256SUMS.txt)
 
+## PU-XL 实机运行照片
+
+![PU-XL 前面板实拍，SysMon 界面下方显示 A 至 H 八个 DMX 端口均为 Out](./docs/images/pu-xl-sysmon-front.jpg)
+
 ## R50 外壳与装配
 
 ![R50 机箱与 LUMEN 面板标识](./docs/images/r50-front.png)
